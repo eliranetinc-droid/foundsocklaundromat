@@ -55,7 +55,7 @@ const atts = (json: string | null): string[] => { try { return JSON.parse(json ?
   <div class="bg-white rounded-2xl border border-line p-5 mb-6">
     <div class="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-2 text-sm">
       {details.filter(([, v]) => v).map(([k, v]) => (
-        <div><span class="opacity-50 text-xs uppercase tracking-wider block">{k}</span>{v}</div>
+        <div class="min-w-0 break-words"><span class="opacity-50 text-xs uppercase tracking-wider block">{k}</span>{v}</div>
       ))}
     </div>
     {ticket.photo_key && (
